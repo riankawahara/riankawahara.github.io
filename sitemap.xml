@@ -2,7 +2,30 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://resume.riankawahara.com/</loc>
-    <lastmod>2026-01-06</lastmod>
     <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://resume.riankawahara.com/projects/devin-cve-loop/</loc>
+  </url>
+  <url>
+    <loc>https://resume.riankawahara.com/projects/mejora-ai-survey/</loc>
+  </url>
+  <url>
+    <loc>https://resume.riankawahara.com/projects/open-data-hackathon/</loc>
+  </url>
+  <url>
+    <loc>https://resume.riankawahara.com/projects/afl-predictor/</loc>
+  </url>
+  <url>
+    <loc>https://resume.riankawahara.com/projects/data-vis-atlas/</loc>
+  </url>
+  <url>
+    <loc>https://resume.riankawahara.com/projects/fit3003-data-warehouse/</loc>
+  </url>
+  <url>
+    <loc>https://resume.riankawahara.com/projects/fit3152-phishing-classifier/</loc>
+  </url>
+  <url>
+    <loc>https://resume.riankawahara.com/projects/fit2086-housing-regression/</loc>
   </url>
 </urlset>
